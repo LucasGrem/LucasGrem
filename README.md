@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Front-end`**
 
-Olá! Me chamo **Lucas Grem**, tenho 18 anos e moro em **Suzano, São Paulo**.  
+Olá! Me chamo **Lucas Grem**, tenho 19 anos e moro em **Suzano, São Paulo**.  
 Atualmente curso **Engenharia de Software** na *Cruzeiro do Sul* e venho me qualificando por meio de cursos como:
 
 - Python, Java Fundamentals, AWS Cloud, Excel Avançado e Power BI (SENAI)
@@ -59,14 +59,6 @@ Tenho grande interesse pela área de tecnologia e estou em constante busca por a
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
 />
 
-<img 
-    align="left" 
-    alt="Python"
-    title="Python" 
-    width="30px" 
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
-/>
 
 <img 
     align="left" 
@@ -75,6 +67,16 @@ Tenho grande interesse pela área de tecnologia e estou em constante busca por a
     width="30px" 
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+/>
+
+
+<img 
+    align="left" 
+    alt="Python"
+    title="Python" 
+    width="30px" 
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
 />
 
 
@@ -125,26 +127,3 @@ Tenho grande interesse pela área de tecnologia e estou em constante busca por a
     width="30px"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" 
 />
-                    
-          
-
-<br/>
-<br/>
-
----
-
-### 📊 Estatísticas
-
-
-<p align="center">
-    <img 
-    alt="GitHub Stats" 
-    height="180em" 
-    src="https://github-readme-stats.vercel.app/api?username=lucasgrem&show_icons=true&theme=cobalt&incluide_all_commits=true&locale=pt-br" 
-  />
-  <img 
-    alt="Top Langs" 
-    height="180em" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasgrem&theme=cobalt&layout=compact&custom_title=Tecnologias&langs_count=9"
-  />
-</p>
