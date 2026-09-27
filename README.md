@@ -1,14 +1,19 @@
 # 🧑🏻‍💻 Lucas Grem
 
-**`Desenvolvedor Front-end`**
+**`Estudante de Engenharia de Software | Backend Java & Service Desk Jr`**
 
 Olá! Me chamo **Lucas Grem**, tenho 19 anos e moro em **Suzano, São Paulo**.  
-Atualmente curso **Engenharia de Software** na *Cruzeiro do Sul* e venho me qualificando por meio de cursos como:
+Atualmente atuo como **Técnico Service Desk Jr** na **SIMPAR S.A.** e curso **Engenharia de Software** na *Universidade Cruzeiro do Sul*. 
 
-- Python, Java Fundamentals, AWS Cloud, Excel Avançado e Power BI (SENAI)
-- HTML, CSS e JavaScript (Curso em Vídeo)
+🎯 **Foco atual:** Desenvolvimento Back-End com Java e Spring Boot (Trilha Alura).  
+🌐 **Idiomas:** Cursando Inglês do básico ao intermediário na *Dreams Hunter*.
 
-Tenho grande interesse pela área de tecnologia e estou em constante busca por aprendizado e crescimento como desenvolvedor. 🚀
+---
+
+### 📌 Sobre mim
+- 💼 **Experiência Prática:** Atuação corporativa no suporte N1 (Freshservice/Jira, Microsoft 365, resolução de chamados e suporte a sistemas).
+- 🏆 **Certificações:** AWS Academy Graduate – Cloud Foundations (AWS/SENAI) e Java Fundamentals (Oracle/SENAI).
+- 🚀 **Projeto em Destaque:** Sistema de Gestão Escolar desenvolvido em Java + Spring Boot + MySQL (orientação a objetos e regras de negócio).
 
 ---
 
@@ -27,10 +32,10 @@ Tenho grande interesse pela área de tecnologia e estou em constante busca por a
             src="https://custom-icon-badges.demolab.com/github/stars/LucasGrem?color=236ad3&style=for-the-badge&labelColor=1155ba&logo=star&label=estrelas"
         />
     </a>
-    <a href="https://www.linkedin.com/in/lucas-grem-762413345/">
+    <a href="https://www.linkedin.com/in/lucas-grem/">
         <img 
-        alt="LinkedIn Profile" 
-        title="Conecte-se comigo no LinkedIn"
+            alt="LinkedIn Profile" 
+            title="Conecte-se comigo no LinkedIn" 
             src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linke&logoColor=236ad3&style=for-the-badge&labelColor=white"
         />
     </a>
@@ -38,92 +43,15 @@ Tenho grande interesse pela área de tecnologia e estou em constante busca por a
 
 ---
 
+### 💻 Linguagens e Tecnologias
 
-### 🤖 Linguagens e Tecnologias
-
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="CSS"
-    title="CSS" 
-    width="30px" 
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
-/>
-
-
-<img 
-    align="left" 
-    alt="JavaScript"
-    title="JavaScript" 
-    width="30px" 
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-/>
-
-
-<img 
-    align="left" 
-    alt="Python"
-    title="Python" 
-    width="30px" 
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
-/>
-
-
-<img 
-    align="left" 
-    alt="java"
-    title="java" 
-    width="30px" 
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" 
-/>
-          
-
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-
-
-<img 
-    align="left" 
-    alt="AWS" 
-    title="AWS"
-    width="30px" 
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" 
-/>
-
-
-<img
-    align="left" 
-    alt="MySql" 
-    title="MySql"
-    width="30px"
-    style="margin-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
-/>
-
-
-<img
-    align="left" 
-    alt="spring initializr" 
-    title="spring initializr"
-    width="30px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" 
-/>
+<p align="left">
+  <img title="Java" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" style="padding-right: 10px;" />
+  <img title="Spring Boot" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" style="padding-right: 10px;" />
+  <img title="MySQL" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="padding-right: 10px;" />
+  <img title="AWS" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" style="padding-right: 10px;" />
+  <img title="Git" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" style="padding-right: 10px;" />
+  <img title="JavaScript" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" style="padding-right: 10px;" />
+  <img title="HTML5" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" style="padding-right: 10px;" />
+  <img title="CSS3" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" style="padding-right: 10px;" />
+</p>
