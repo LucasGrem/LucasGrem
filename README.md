@@ -2,7 +2,7 @@
 
 **`Estudante de Engenharia de Software | Backend Java & Service Desk Jr`**
 
-Olá! Me chamo **Lucas Grem**, tenho 19 anos e moro em **Suzano, São Paulo**.  
+Olá! Me chamo **Lucas Grem**, tenho 20 anos e moro em **Suzano, São Paulo**.  
 Atualmente atuo como **Técnico Service Desk Jr** na **SIMPAR S.A.** e curso **Engenharia de Software** na *Universidade Cruzeiro do Sul*. 
 
 🎯 **Foco atual:** Desenvolvimento Back-End com Java e Spring Boot (Trilha Alura).  
@@ -11,7 +11,7 @@ Atualmente atuo como **Técnico Service Desk Jr** na **SIMPAR S.A.** e curso **E
 ---
 
 ### 📌 Sobre mim
-- 💼 **Experiência Prática:** Atuação corporativa no suporte N1 (Freshservice/Jira, Microsoft 365, resolução de chamados e suporte a sistemas).
+- 💼 **Experiência Prática:** Atuação corporativa no suporte N1 (Freshservice/Jira, Active Directory, Azure, resolução de chamados e suporte a sistemas).
 - 🏆 **Certificações:** AWS Academy Graduate – Cloud Foundations (AWS/SENAI) e Java Fundamentals (Oracle/SENAI).
 - 🚀 **Projeto em Destaque:** Sistema de Gestão Escolar desenvolvido em Java + Spring Boot + MySQL (orientação a objetos e regras de negócio).
 
@@ -46,12 +46,65 @@ Atualmente atuo como **Técnico Service Desk Jr** na **SIMPAR S.A.** e curso **E
 ### 💻 Linguagens e Tecnologias
 
 <p align="left">
-  <img title="Java" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" style="padding-right: 10px;" />
-  <img title="Spring Boot" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" style="padding-right: 10px;" />
-  <img title="MySQL" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="padding-right: 10px;" />
-  <img title="AWS" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" style="padding-right: 10px;" />
-  <img title="Git" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" style="padding-right: 10px;" />
-  <img title="JavaScript" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" style="padding-right: 10px;" />
-  <img title="HTML5" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" style="padding-right: 10px;" />
-  <img title="CSS3" width="36px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" style="padding-right: 10px;" />
+  <img 
+  title="Java" 
+  width="36px" 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+  style="padding-right: 10px;"
+  />
+  <img 
+  title="Spring Boot" 
+  width="36px" 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original-wordmark.svg"
+  style="padding-right: 10px;"
+  />
+  <img 
+  title="MySQL" 
+  width="36px" 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+  style="padding-right: 10px;"
+  />
+  <img 
+  title="AWS" 
+  width="36px"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain.svg"
+  style="padding-right: 10px;"
+  />
+  <img 
+  title="Git" 
+  width="36px" 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+  style="padding-right: 10px;"
+  />
+  <img title="JavaScript" 
+  width="36px" 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+  style="padding-right: 10px;"
+  />
+  <img 
+  title="HTML5" 
+  width="36px" 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+  style="padding-right: 10px;"
+  />
+  <img 
+  title="CSS3" 
+  width="36px" 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+  style="padding-right: 10px;"
+  />
+</p>
+
+---
+
+### 📊 Estatísticas
+
+<p align="center">
+  <a href="https://github.com/LucasGrem">
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=LucasGrem&rank_icon=github&custom_title=Minhas%20estat%C3%ADsticas%20no%20GitHub&include_all_commits=true&locale=pt-br&theme=blue_navy" alt="GitHub Stats" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/LucasGrem">
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=LucasGrem&layout=compact&langs_count=4&locale=pt-br&theme=blue_navy" alt="Top Languages" />
+  </a>
 </p>
